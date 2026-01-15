@@ -33,12 +33,3 @@ Schema Optimization: Designed normalized SQL tables to handle high-volume transa
 
 [ ] Phase 4: Visualization (Power BI / Tableau Integration) 
 
-📂 Repository Structure
-Plaintext
-
-├── data/               # Raw and processed datasets (Git-ignored for large files)
-├── src/
-│   ├── ingestion/      # Asynchronous loading scripts
-│   └── cleaning/       # Pandas validation scripts
-├── sql/                # Database schema and queries
-└── README.md
